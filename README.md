@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server built with FastMCP that provides tools, resources, and prompts for greeting, math operations, user management, and system monitoring.
 
+<a href="https://glama.ai/mcp/servers/@shazaaly/mcp-boilerplate">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@shazaaly/mcp-boilerplate/badge" alt="Boilerplate Server MCP server" />
+</a>
+
 ## Features
 
 - **Tools**: Greeting, math operations (add/multiply), user information lookup
